@@ -1,6 +1,6 @@
 # Hi, I'm İrem Oğuz
 
-Computer Engineering senior focused on **AI / Deep Learning**, **Privacy & AI Security**, and **Backend Engineering**.
+Computer Engineering Student (4th Year) focused on **AI / Deep Learning**, **Privacy & AI Security**, and **Backend Engineering**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-irem--oğuz-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irem-o%C4%9Fuz)
 
