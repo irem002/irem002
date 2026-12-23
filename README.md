@@ -8,8 +8,8 @@ Computer Engineering Student (4th Year) focused on **AI / Deep Learning**, **Pri
 
 ## Featured Projects
 
-### 1. SYNAP — Synthetic Neural Adaptive Platform *(Ongoing — BAP Research Project)*
-> **Status:** Active university-supported **BAP (Scientific Research Project)**. The source repository is currently kept private during active development and research evaluation.
+### 1. SYNAP — Synthetic Neural Adaptive Platform *(Ongoing — TÜBİTAK Project)*
+> **Status:** Active **TÜBİTAK** project. The source repository is currently kept private during active development and research evaluation.
 
 A privacy-preserving synthetic data generation and AI security evaluation platform built with a **Contract-First** architecture (`BaseGenerativeModel`) across tabular, vision, text, and sensor modalities.
 
